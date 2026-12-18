@@ -1,5 +1,18 @@
 # @birdybeep/cli
 
+## 0.8.7
+
+### Patch Changes
+
+- b2be72f: Use the system Keychain executable, scrub local paths from URL components, and bound hook input and OpenCode event forwarding.
+- Updated dependencies [b2be72f]
+  - @birdybeep/agent-core@0.8.7
+  - @birdybeep/opencode@0.8.7
+  - @birdybeep/claude-code@0.8.7
+  - @birdybeep/codex@0.8.7
+  - @birdybeep/copilot@0.8.7
+  - @birdybeep/cursor@0.8.7
+
 ## 0.8.6
 
 ### Patch Changes
