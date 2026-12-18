@@ -1,5 +1,11 @@
 # @birdybeep/agent-core
 
+## 0.8.7
+
+### Patch Changes
+
+- b2be72f: Use the system Keychain executable, scrub local paths from URL components, and bound hook input and OpenCode event forwarding.
+
 ## 0.8.6
 
 ## 0.8.5

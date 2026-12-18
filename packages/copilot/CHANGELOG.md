@@ -1,5 +1,12 @@
 # @birdybeep/copilot
 
+## 0.8.7
+
+### Patch Changes
+
+- Updated dependencies [b2be72f]
+  - @birdybeep/agent-core@0.8.7
+
 ## 0.8.6
 
 ### Patch Changes
